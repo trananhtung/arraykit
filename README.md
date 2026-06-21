@@ -3,10 +3,10 @@
 > Tiny, type-safe **array utilities** — `chunk`, `groupBy`, `keyBy`, `countBy`, `uniqueBy`, `partition`, `sortBy`, `zip`, `range`, and numeric helpers. **Zero dependencies**.
 
 [![CI](https://github.com/trananhtung/arraykit/actions/workflows/ci.yml/badge.svg)](https://github.com/trananhtung/arraykit/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/arraykit.svg)](https://www.npmjs.com/package/arraykit)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/arraykit)](https://bundlephobia.com/package/arraykit)
-[![types](https://img.shields.io/npm/types/arraykit.svg)](https://www.npmjs.com/package/arraykit)
-[![license](https://img.shields.io/npm/l/arraykit.svg)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@billdaddy/arraykit.svg)](https://www.npmjs.com/package/@billdaddy/arraykit)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@billdaddy/arraykit)](https://bundlephobia.com/package/@billdaddy/arraykit)
+[![types](https://img.shields.io/npm/types/@billdaddy/arraykit.svg)](https://www.npmjs.com/package/@billdaddy/arraykit)
+[![license](https://img.shields.io/npm/l/@billdaddy/arraykit.svg)](./LICENSE)
 
 JavaScript got `.flat()`, `.at()`, and `Object.groupBy` — but you still reach for
 lodash the moment you need `chunk`, a stable multi-key `sortBy`, or `keyBy`.
@@ -14,7 +14,7 @@ lodash the moment you need `chunk`, a stable multi-key `sortBy`, or `keyBy`.
 typed, and **zero-dependency** — import only what you use.
 
 ```ts
-import { chunk, groupBy, sortBy } from "arraykit";
+import { chunk, groupBy, sortBy } from "@billdaddy/arraykit";
 
 chunk([1, 2, 3, 4, 5], 2);                       // [[1, 2], [3, 4], [5]]
 groupBy(users, (u) => u.role);                   // { admin: [...], user: [...] }
@@ -34,14 +34,14 @@ sortBy(users, (u) => u.lastName, (u) => u.age);  // stable, multi-key
 ## Install
 
 ```bash
-npm install arraykit
-# or: pnpm add arraykit  /  yarn add arraykit  /  bun add arraykit
+npm install @billdaddy/arraykit
+# or: pnpm add @billdaddy/arraykit  /  yarn add @billdaddy/arraykit  /  bun add @billdaddy/arraykit
 ```
 
 ## Grouping & dedupe
 
 ```ts
-import { chunk, groupBy, keyBy, countBy, partition, uniqueBy } from "arraykit";
+import { chunk, groupBy, keyBy, countBy, partition, uniqueBy } from "@billdaddy/arraykit";
 
 chunk([1, 2, 3, 4, 5], 2);                 // [[1, 2], [3, 4], [5]]
 groupBy([1, 2, 3, 4], (n) => n % 2 ? "odd" : "even"); // { odd: [1,3], even: [2,4] }
@@ -55,7 +55,7 @@ uniqueBy([1, 1, 2, 3]);                    // [1, 2, 3]  (identity)
 ## Ordering
 
 ```ts
-import { sortBy, zip, range } from "arraykit";
+import { sortBy, zip, range } from "@billdaddy/arraykit";
 
 sortBy(people, (p) => p.age);              // ascending, original untouched
 sortBy(people, (p) => p.last, (p) => p.age); // last name, then age
@@ -71,7 +71,7 @@ range(3, 0);     // [3, 2, 1]
 ## Numerics
 
 ```ts
-import { sum, sumBy, mean, minBy, maxBy } from "arraykit";
+import { sum, sumBy, mean, minBy, maxBy } from "@billdaddy/arraykit";
 
 sum([1, 2, 3]);                  // 6
 sumBy(carts, (c) => c.total);    // total of totals
