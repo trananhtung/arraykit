@@ -1,6 +1,6 @@
 {
   "name": "@billdaddy/arraykit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, type-safe array utilities — chunk, groupBy, keyBy, countBy, uniqueBy, partition, sortBy, zip, range, and numeric helpers. Zero dependencies.",
   "keywords": [
     "array",
